@@ -2,6 +2,8 @@
 #include "XO_Game.h"
 #include"numerical.h"
 #include "Memory_Game.h"
+#include "Pyramid_Game.h"
+#include "TicTacToe4x4.h"
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -26,6 +28,8 @@ int main() {
             << "1. Numerical Tic-Tac-Toe (3x3)\n"
             << "2. Memory Tic-Tac-Toe (3x3)\n"
             << "3. Classic X-O (3x3) \n"
+            << "4. Pyramid TIC-Tac-Toe\n"
+            << "5. Tic-Tac-Toe 4x4 \n"
             << "0. Exit\n"
             << "----------------------------------------\n"
             << "Choose a game: ";
@@ -55,6 +59,12 @@ int main() {
         case 3:
             run_game<XOBoard, XOConsoleUI, char>();
             break;
+        case 4:
+            run_game<pyramid_ttt::PyramidBoard, pyramid_ttt::PyramidUI, char>();
+            break;
+        case 5:
+            run_game<ttt_4x4::Board4x4, ttt_4x4::UI4x4, char>();
+
 
         default:
             cout << "Invalid choice. Please select a valid option.\n";
