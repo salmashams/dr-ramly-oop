@@ -7,7 +7,7 @@
 #include <iostream>
 #include <limits>
 #include <memory>
-
+#include "SUS.h"
 using namespace std;
 
 template <typename BoardType, typename UIType, typename CellType>
@@ -64,6 +64,9 @@ int main() {
             break;
         case 5:
             run_game<ttt_4x4::Board4x4, ttt_4x4::UI4x4, char>();
+                case 6:
+                run_game<sus::SUS_Board, sus::SUS_UI, char>();
+                break;
 
 
         default:
