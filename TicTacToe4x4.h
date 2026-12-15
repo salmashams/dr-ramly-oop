@@ -31,7 +31,7 @@ namespace ttt_4x4 {
 
     class SmartPlayer4x4 : public bgf::Player<char> {
     private:
-        static constexpr int MAX_DEPTH = 4; // عمق مناسب وسريع جداً لبورد 4x4
+        static constexpr int MAX_DEPTH = 4; 
 
         char opponent_symbol() const;
         int evaluate_board(const bgf::Board<char>& sim_board) const;
