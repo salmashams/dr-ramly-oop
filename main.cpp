@@ -10,6 +10,7 @@
 #include "FourInARow.h"
 #include "Misere_Game.h"
 #include "Word.h"
+#include "ObstaclesTTT.h"
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -42,6 +43,7 @@ int main() {
             << "9.  Numerical Tic-Tac-Toe\n"
             << "10. Diamond Tic-Tac-Toe\n"
             << "11. Memory Tic-Tac-Toe\n"
+            << "12. Obstcales Tic-Tac-Toe\n"
             << "0.  Exit\n"
             << "----------------------------------------\n"
             << "Choose a game: ";
@@ -92,6 +94,9 @@ int main() {
             break;
         case 11:
             run_game<MemoryBoard, MemoryUI, char>();
+            break;
+        case 12:
+            run_game<obstacles_ttt::ObstacleBoard, obstacles_ttt::ObstacleUI, char>();
             break;
         default:
             cout << "Invalid choice. Please select a valid option.\n";
