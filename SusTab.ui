@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>SusTab</class>
+    <widget class="QWidget" name="SusTab">
+        <property name="geometry">
+            <rect>
+                <x>0</x>
+                <y>0</y>
+                <width>1050</width>
+                <height>600</height>
+            </rect>
+        </property>
+        <widget class="QTableWidget" name="grid">
+            <property name="geometry">
+                <rect>
+                    <x>20</x>
+                    <y>20</y>
+                    <width>380</width>
+                    <height>380</height>
+                </rect>
+            </property>
+            <property name="rowCount">
+                <number>3</number>
+            </property>
+            <property name="columnCount">
+                <number>3</number>
+            </property>
+        </widget>
+        <widget class="QLabel" name="scoreS">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>30</y>
+                    <width>140</width>
+                    <height>28</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>S: 0</string>
+            </property>
+            <property name="styleSheet">
+                <string notr="true">font-size:18px;font-weight:bold;color:#89b4fa;</string>
+            </property>
+        </widget>
+        <widget class="QLabel" name="scoreU">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>64</y>
+                    <width>140</width>
+                    <height>28</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>U: 0</string>
+            </property>
+            <property name="styleSheet">
+                <string notr="true">font-size:18px;font-weight:bold;color:#f38ba8;</string>
+            </property>
+        </widget>
+        <widget class="QLabel" name="turn">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>104</y>
+                    <width>300</width>
+                    <height>24</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Turn: Player 1 (S)</string>
+            </property>
+        </widget>
+        <widget class="QComboBox" name="mode">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>140</y>
+                    <width>180</width>
+                    <height>28</height>
+                </rect>
+            </property>
+        </widget>
+        <widget class="QPushButton" name="btnReset">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>180</y>
+                    <width>110</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Reset</string>
+            </property>
+        </widget>
+    </widget>
+    <resources/>
+    <connections/>
+</ui>

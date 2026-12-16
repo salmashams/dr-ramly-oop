@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>MainWindow</class>
+    <widget class="QMainWindow" name="MainWindow">
+        <property name="geometry">
+            <rect>
+                <x>0</x>
+                <y>0</y>
+                <width>1100</width>
+                <height>680</height>
+            </rect>
+        </property>
+        <property name="windowTitle">
+            <string>Board Games</string>
+        </property>
+        <property name="styleSheet">
+            <string notr="true">QMainWindow {
+                background-color: #1e1e2e;
+                }
+                QWidget {
+                background-color: #1e1e2e;
+                color: #cdd6f4;
+                }
+                QTabWidget::pane {
+                border: 1px solid #45475a;
+                background-color: #181825;
+                }
+                QTabBar::tab {
+                background-color: #313244;
+                color: #cdd6f4;
+                padding: 8px 18px;
+                border: 1px solid #45475a;
+                }
+                QTabBar::tab:selected {
+                background-color: #89b4fa;
+                color: #11111b;
+                font-weight: bold;
+                }
+                QTableWidget {
+                background-color: #181825;
+                color: #cdd6f4;
+                gridline-color: #45475a;
+                border: 1px solid #45475a;
+                }
+                QPushButton {
+                background-color: #89b4fa;
+                color: #11111b;
+                font-weight: bold;
+                border-radius: 4px;
+                padding: 6px;
+                }
+                QPushButton:hover {
+                background-color: #b4befe;
+                }
+                QComboBox {
+                background-color: #313244;
+                color: #cdd6f4;
+                border: 1px solid #45475a;
+                padding: 4px;
+                }
+                QLabel {
+                color: #cdd6f4;
+                background: transparent;
+                }</string>
+        </property>
+        <widget class="QWidget" name="centralwidget">
+            <layout class="QVBoxLayout" name="rootLayout">
+                <item>
+                    <widget class="QTabWidget" name="tabs"/>
+                </item>
+            </layout>
+        </widget>
+        <widget class="QMenuBar" name="menubar"/>
+        <widget class="QStatusBar" name="statusbar"/>
+    </widget>
+    <resources/>
+    <connections/>
+</ui>
