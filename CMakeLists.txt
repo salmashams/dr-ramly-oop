@@ -52,6 +52,15 @@ add_executable(BoardGamesGUI
         fourbyfourtab.cpp
         fourbyfourtab.h
         fourbyfourtab.ui
+        miseretab.cpp
+        miseretab.h
+        miseretab.ui
+        diamondtab.cpp
+        diamondtab.h
+        diamondtab.ui
+        obstaclestab.cpp
+        obstaclestab.h
+        obstaclestab.ui
 )
 target_link_libraries(BoardGamesGUI PRIVATE game_logic Qt6::Widgets)
 
