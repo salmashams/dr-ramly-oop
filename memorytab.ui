@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>MemoryTab</class>
+    <widget class="QWidget" name="MemoryTab">
+        <property name="geometry">
+            <rect>
+                <x>0</x>
+                <y>0</y>
+                <width>1050</width>
+                <height>600</height>
+            </rect>
+        </property>
+        <widget class="QTableWidget" name="grid">
+            <property name="geometry">
+                <rect>
+                    <x>20</x>
+                    <y>20</y>
+                    <width>380</width>
+                    <height>380</height>
+                </rect>
+            </property>
+            <property name="rowCount">
+                <number>3</number>
+            </property>
+            <property name="columnCount">
+                <number>3</number>
+            </property>
+        </widget>
+        <widget class="QLabel" name="hint">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>30</y>
+                    <width>350</width>
+                    <height>48</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Marks are hidden as '?' until the game ends!</string>
+            </property>
+            <property name="wordWrap">
+                <bool>true</bool>
+            </property>
+        </widget>
+        <widget class="QLabel" name="turn">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>95</y>
+                    <width>300</width>
+                    <height>24</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Turn: Player 1 (X)</string>
+            </property>
+        </widget>
+        <widget class="QComboBox" name="mode">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>135</y>
+                    <width>180</width>
+                    <height>28</height>
+                </rect>
+            </property>
+        </widget>
+        <widget class="QPushButton" name="btnReset">
+            <property name="geometry">
+                <rect>
+                    <x>430</x>
+                    <y>175</y>
+                    <width>110</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Reset</string>
+            </property>
+        </widget>
+    </widget>
+    <resources/>
+    <connections/>
+</ui>
