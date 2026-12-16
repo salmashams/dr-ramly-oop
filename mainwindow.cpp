@@ -9,6 +9,9 @@
 #include "miseretab.h"
 #include "diamondtab.h"
 #include "obstaclestab.h"
+#include "game5x5tab.h"
+#include "wordtab.h"
+#include "memorytab.h"
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent), ui(new Ui::MainWindow)
@@ -24,6 +27,9 @@ MainWindow::MainWindow(QWidget *parent)
     ui->tabs->addTab(new MisereTab(this), "Misere");
     ui->tabs->addTab(new DiamondTab(this), "Diamond");
     ui->tabs->addTab(new ObstaclesTab(this), "Obstacles");
+    ui->tabs->addTab(new Game5x5Tab(this), "5x5");
+    ui->tabs->addTab(new WordTab(this), "Word");
+    ui->tabs->addTab(new MemoryTab(this), "Memory");
 }
 
 MainWindow::~MainWindow()
