@@ -61,6 +61,15 @@ add_executable(BoardGamesGUI
         obstaclestab.cpp
         obstaclestab.h
         obstaclestab.ui
+        game5x5tab.cpp
+        game5x5tab.h
+        game5x5tab.ui
+        wordtab.cpp
+        wordtab.h
+        wordtab.ui
+        memorytab.cpp
+        memorytab.h
+        memorytab.ui
 )
 target_link_libraries(BoardGamesGUI PRIVATE game_logic Qt6::Widgets)
 
