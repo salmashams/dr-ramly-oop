@@ -6,6 +6,9 @@
 #include "xotab.h"
 #include "pyramidtab.h"
 #include "fourbyfourtab.h"
+#include "miseretab.h"
+#include "diamondtab.h"
+#include "obstaclestab.h"
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent), ui(new Ui::MainWindow)
@@ -18,6 +21,9 @@ MainWindow::MainWindow(QWidget *parent)
     ui->tabs->addTab(new XOTab(this), "Classic X-O");
     ui->tabs->addTab(new PyramidTab(this), "Pyramid");
     ui->tabs->addTab(new FourByFourTab(this), "4x4 Moving");
+    ui->tabs->addTab(new MisereTab(this), "Misere");
+    ui->tabs->addTab(new DiamondTab(this), "Diamond");
+    ui->tabs->addTab(new ObstaclesTab(this), "Obstacles");
 }
 
 MainWindow::~MainWindow()
