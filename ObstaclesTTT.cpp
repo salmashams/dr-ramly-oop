@@ -103,9 +103,6 @@ namespace obstacles_ttt {
         }
         return moves;
     }
-
-    
-
     ObstacleSimpleAI::ObstacleSimpleAI(const std::string& name, char symbol)
         : bgf::Player<char>(name, symbol, bgf::PlayerType::AI) {}
 
