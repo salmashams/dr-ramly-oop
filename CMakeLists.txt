@@ -43,6 +43,15 @@ add_executable(BoardGamesGUI
         numericaltab.cpp
         numericaltab.h
         numericaltab.ui
+        xotab.cpp
+        xotab.h
+        xotab.ui
+        pyramidtab.cpp
+        pyramidtab.h
+        pyramidtab.ui
+        fourbyfourtab.cpp
+        fourbyfourtab.h
+        fourbyfourtab.ui
 )
 target_link_libraries(BoardGamesGUI PRIVATE game_logic Qt6::Widgets)
 
